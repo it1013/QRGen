@@ -1,4 +1,4 @@
-#!/usr/bin/env python
+#!/usr/bin/env python3
 #REQ: pip install pyqt6 qrcode pillow
 #RUN: python qr_code_generator.py
 import os
