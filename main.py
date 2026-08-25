@@ -21,7 +21,7 @@ class Window(QWidget):
         super().__init__()
 
         self.setWindowTitle("QR Code Generator")
-        self.setWindowIcon(QIcon("resources/icon.png"))
+        self.setWindowIcon(QIcon("resources/logo.png"))
         self.setToolTip("Generate QR Code")
         self.setGeometry(100, 100, 400, 300)
 
